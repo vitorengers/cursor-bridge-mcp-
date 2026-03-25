@@ -24,8 +24,8 @@ Connects Claude Code to GPT-5.4 (or any Cursor-supported model) through 30+ spec
 
 ```bash
 # 1. Clone and build
-git clone https://github.com/YOUR_USERNAME/cursor-bridge-mcp.git
-cd cursor-bridge-mcp/mcp-cursor-bridge
+git clone https://github.com/vitorengers/cursor-bridge-mcp-.git
+cd cursor-bridge-mcp-/mcp-cursor-bridge
 npm install
 npm run build
 
@@ -121,7 +121,7 @@ npm run check    # Build + test
 
 | Project | Description |
 |---------|-------------|
-| [agentic-os](https://github.com/YOUR_USERNAME/agentic-os) | Full AI development operating system template for Claude Code. Uses cursor-bridge-mcp for dual-AI review, plus Obsidian integration, specialized agents, slash commands, and pre-commit hooks. |
+| [agentic-os](https://github.com/vitorengers/agentic-os) | Full AI development operating system template for Claude Code. Uses cursor-bridge-mcp for dual-AI review, plus Obsidian integration, specialized agents, slash commands, and pre-commit hooks. |
 
 ## License
 
