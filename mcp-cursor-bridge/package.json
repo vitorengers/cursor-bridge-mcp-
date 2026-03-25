@@ -1,0 +1,27 @@
+{
+  "name": "mcp-cursor-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Custom MCP server that routes second-perspective analysis through Cursor CLI.",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/server.ts",
+    "start": "node dist/server.js",
+    "test": "node --test dist/tests/*.test.js",
+    "check": "npm run build && npm run test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

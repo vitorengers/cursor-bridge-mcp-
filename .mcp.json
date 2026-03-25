@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cursor-bridge": {
+      "command": "node",
+      "args": ["./mcp-cursor-bridge/dist/server.js"],
+      "env": {
+        "MCP_WORKSPACE_ROOT": ".",
+        "MCP_ALLOWED_PATHS": ".",
+        "CURSOR_AGENT_COMMAND": "agent",
+        "MCP_LOG_LEVEL": "info"
+      }
+    }
+  }
+}
